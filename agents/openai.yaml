@@ -1,0 +1,3 @@
+display_name: 电赛设计报告skill
+short_description: 生成、审查并规范电子设计竞赛 Word 设计报告。
+default_prompt: 按电赛设计报告规范生成或审查 Word 报告，检查格式、结构、隐私信息、公式图表和真实参考文献。
